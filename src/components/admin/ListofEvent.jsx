@@ -72,9 +72,7 @@ const ListofEvent = () => {
 
                   <td className="py-3 px-4 text-center">
                     <div className="flex justify-center gap-3">
-                      <button className="bg-blue-600 text-white px-3 py-1 rounded-md text-sm hover:bg-blue-700">
-                        Update
-                      </button>
+                     
 
                       <button
                         onClick={() => handleDelete(item._id)}
